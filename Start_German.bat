@@ -1,4 +1,4 @@
 @echo off
-cd /d "D:\My projects\german-vocab-flashcards"
+cd /d "%~dp0"
 start "" pythonw flashcard_gui.py
 exit
