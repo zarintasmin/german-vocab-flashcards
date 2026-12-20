@@ -6,9 +6,6 @@
 
 A smart, visual desktop application designed to help learners master German vocabulary, specifically focusing on the difficult "Der, Die, Das" gender rules using visual color association psychology.
 
-![App Screenshot](screenshot.png)
-*(Add a screenshot of your app here if you have one)*
-
 ## 🌟 Key Features
 
 ### 🎨 Visual Gender Coding
@@ -38,7 +35,7 @@ Includes a dedicated **Vocabulary Manager Dashboard** (`vocab_manager.py`) that 
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/german-vocab-flashcards.git](https://github.com/YOUR_USERNAME/german-vocab-flashcards.git)
+    git clone https://github.com/zarintasminannur-blip/german-vocab-flashcards.git
     cd german-vocab-flashcards
     ```
 
@@ -58,8 +55,14 @@ Includes a dedicated **Vocabulary Manager Dashboard** (`vocab_manager.py`) that 
 | :--- | :--- |
 | `flashcard_gui.py` | The main application window where you study. |
 | `vocab_manager.py` | The dashboard to add new words or categories. |
+| `quiz.py` | Interactive quiz script for practicing German vocabulary. |
+| `clean_duplicates.py` | Utility script to remove duplicate entries from the vocabulary dataset. |
 | `vocab.json` | The database storing all words, meanings, and categories. |
+| `vocab_cleaned.json` | Cleaned vocabulary dataset without duplicates. |
 | `add.py` | (Legacy) Simple command-line script for adding words. |
+| `Start_German.bat` | Windows launcher script for starting the flashcard GUI. |
+| `README.md` | Project documentation. |
+| `LICENSE` | MIT License. |
 
 ## 📝 How to Bulk Import Words
 To add many words at once using the **Manager**:
@@ -75,8 +78,7 @@ To add many words at once using the **Manager**:
 
 ## 👤 Author
 **Zarin Tasmin An Nur**
-* Research Assistant | Aspiring PhD Researcher
-* International Student in Germany
+* M.Sc. Autonomy Technologies Student at FAU Erlangen-Nuremberg | Research Assistant
 
 ---
 *Created with ❤️ and Python.*
