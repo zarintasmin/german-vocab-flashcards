@@ -35,7 +35,7 @@ Includes a dedicated **Vocabulary Manager Dashboard** (`vocab_manager.py`) that 
 
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/zarintasminannur-blip/german-vocab-flashcards.git
+    git clone https://github.com/zarintasmin/german-vocab-flashcards.git
     cd german-vocab-flashcards
     ```
 
